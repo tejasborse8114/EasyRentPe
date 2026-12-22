@@ -7,20 +7,20 @@ import ConceptHowItWorks from "@/components/ConceptHowItWorks";
 import ConceptMobileAppSection from "@/components/ConceptMobileAppSection";
 
 export const metadata: Metadata = {
-  title: "Easy RentPe — Manage your PG. Simplify your life.",
+  title: "Easy RentPe — Stop Chasing Rent. Run Your PG on Autopilot.",
   description:
-    "Manage tenants, collect rent, track expenses and resolve complaints — all in one place with Easy RentPe.",
+    "Collect rent 3x faster via UPI & cash, onboard tenants with digital signature & selfie verification, and track live occupancy & profit analytics — all in one place.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Easy RentPe — Manage your PG. Simplify your life.",
+    title: "Easy RentPe — Stop Chasing Rent. Run Your PG on Autopilot.",
     description:
-      "Manage tenants, collect rent, track expenses and resolve complaints — all in one place with Easy RentPe.",
+      "Collect rent 3x faster via UPI & cash, onboard tenants with digital signature & selfie verification, and track live occupancy & profit analytics — all in one place.",
     url: "/",
   },
   twitter: {
-    title: "Easy RentPe — Manage your PG. Simplify your life.",
+    title: "Easy RentPe — Stop Chasing Rent. Run Your PG on Autopilot.",
     description:
-      "Manage tenants, collect rent, track expenses and resolve complaints — all in one place with Easy RentPe.",
+      "Collect rent 3x faster via UPI & cash, onboard tenants with digital signature & selfie verification, and track live occupancy & profit analytics — all in one place.",
   },
 };
 
