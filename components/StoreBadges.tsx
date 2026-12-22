@@ -37,12 +37,12 @@ function StoreBadge({ href, glyph, eyebrow, storeName }: StoreBadgeProps) {
       target={isPlaceholder ? undefined : "_blank"}
       rel={isPlaceholder ? undefined : "noopener noreferrer"}
       aria-label={`${eyebrow} ${storeName}`}
-      className="flex items-center gap-3 rounded-xl border border-white/10 bg-black px-4 py-2.5 text-white shadow-card transition-colors hover:bg-black/80"
+      className="flex flex-1 sm:flex-initial min-w-[145px] items-center justify-center gap-2.5 sm:gap-3 rounded-xl border border-slate-900 bg-black px-4 py-2.5 text-white shadow-sm transition-all duration-200 hover:bg-slate-900 active:scale-95 group"
     >
       {glyph}
       <span className="flex flex-col leading-tight">
-        <span className="text-[10px] uppercase tracking-wide text-white/70">{eyebrow}</span>
-        <span className="text-sm font-semibold">{storeName}</span>
+        <span className="text-[9px] sm:text-[10px] uppercase tracking-wide text-white/70">{eyebrow}</span>
+        <span className="text-xs sm:text-sm font-semibold">{storeName}</span>
       </span>
     </a>
   );

@@ -5,23 +5,15 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    color-scheme: light dark;
   }
 
   body {
-    @apply relative bg-surface bg-grid-pattern bg-[length:44px_44px] bg-center text-ink antialiased;
-  }
-
-  body::before {
-    content: "";
-    @apply pointer-events-none fixed inset-0 z-0 bg-noise opacity-[0.035];
-  }
-
-  ::selection {
-    @apply bg-accent/30;
+    @apply relative bg-white text-ink dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-accent/20 selection:text-primary dark:selection:text-emerald-300 transition-colors duration-200;
   }
 
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-accent;
+    @apply outline-2 outline-offset-2 outline-primary dark:outline-emerald-400;
   }
 }
 
@@ -31,30 +23,30 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-accent to-accent-dark px-6 py-3 text-sm font-semibold text-white shadow-glow transition-all duration-200 hover:-translate-y-0.5 hover:scale-[1.03] hover:shadow-lg active:scale-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-dark;
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#0B2545] hover:bg-[#143966] dark:bg-[#00A859] dark:hover:bg-[#008A48] text-white px-6 py-3 text-sm font-semibold shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B2545] dark:focus-visible:outline-[#00A859];
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-primary/20 bg-surface-elevated px-6 py-3 text-sm font-semibold text-primary shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:scale-[1.03] hover:border-primary/40 hover:bg-primary/10 active:scale-[0.97];
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-[#0B2545] dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800 dark:text-slate-100 px-6 py-3 text-sm font-semibold shadow-sm transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98];
   }
 
   .section {
-    @apply py-16 sm:py-20 lg:py-24;
+    @apply py-12 sm:py-16 lg:py-20;
   }
 
   .card {
-    @apply rounded-2xl border border-white/10 bg-surface-elevated p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-soft;
+    @apply rounded-2xl border border-slate-200/80 bg-white dark:border-slate-800 dark:bg-slate-900 p-6 shadow-sm transition-all duration-200 hover:shadow-md hover:border-slate-300 dark:hover:border-slate-700;
   }
 
   .eyebrow {
-    @apply text-sm font-semibold uppercase tracking-wide text-accent;
+    @apply inline-flex items-center gap-1.5 rounded-full bg-[#E6F7F0] dark:bg-emerald-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#00A859] dark:text-emerald-400;
   }
 
   .gradient-text {
-    @apply animate-gradient-x bg-[length:200%_auto] bg-gradient-to-r from-primary via-primary-light to-primary bg-clip-text text-transparent;
+    @apply text-[#00A859] dark:text-emerald-400 font-extrabold;
   }
 
   .glow-orb {
-    @apply pointer-events-none absolute animate-pulse-glow rounded-full blur-3xl;
+    @apply pointer-events-none absolute rounded-full blur-3xl opacity-20;
   }
 }

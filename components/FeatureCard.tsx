@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import type { ReactNode } from "react";
+import ThreeDTiltCard from "./ThreeDTiltCard";
 
 type FeatureCardProps = {
   icon: ReactNode;
@@ -20,17 +21,37 @@ export default function FeatureCard({
     <motion.div
       initial={{ opacity: 0, y: 24, scale: 0.92 }}
       whileInView={{ opacity: 1, y: 0, scale: 1 }}
-      whileHover={{ scale: 1.03, y: -4 }}
-      whileTap={{ scale: 0.98 }}
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.5, delay: Math.min(index * 0.06, 0.3) }}
-      className="card h-full"
+      className="h-full"
     >
-      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-primary/20 to-primary/5">
-        {icon}
-      </div>
-      <h3 className="mt-4 text-lg font-semibold text-ink">{title}</h3>
-      <p className="mt-2 text-sm text-ink-muted">{description}</p>
+      <ThreeDTiltCard maxTilt={12} scale={1.03} className="h-full">
+        <div
+          style={{ transformStyle: "preserve-3d" }}
+          className="card h-full flex flex-col justify-between border-violet-900/30 bg-surface-elevated/85 backdrop-blur-md hover:border-primary/50 hover:shadow-glow transition-all"
+        >
+          <div>
+            <div
+              style={{ transform: "translateZ(32px)" }}
+              className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-500/25 via-purple-500/10 to-transparent border border-violet-500/30 shadow-md text-[#A78BFA]"
+            >
+              {icon}
+            </div>
+            <h3
+              style={{ transform: "translateZ(22px)" }}
+              className="mt-4 text-lg font-bold text-white"
+            >
+              {title}
+            </h3>
+            <p
+              style={{ transform: "translateZ(14px)" }}
+              className="mt-2 text-sm text-slate-400 leading-relaxed"
+            >
+              {description}
+            </p>
+          </div>
+        </div>
+      </ThreeDTiltCard>
     </motion.div>
   );
 }

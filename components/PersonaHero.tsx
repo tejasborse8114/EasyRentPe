@@ -20,34 +20,35 @@ export default function PersonaHero({
   ctaLabel,
 }: PersonaPageProps) {
   return (
-    <section className="section relative overflow-hidden">
-      <div className="glow-orb -left-16 top-0 h-64 w-64 bg-primary/15" aria-hidden="true" />
-      <div className="glow-orb -right-16 top-20 h-64 w-64 bg-accent/15" aria-hidden="true" />
+    <section className="section relative overflow-hidden bg-white dark:bg-slate-950 transition-colors duration-200">
       <div className="container-page relative">
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
           className="mx-auto max-w-3xl text-center"
         >
-          <p className="eyebrow">{eyebrow}</p>
-          <h1 className="gradient-text mt-3 text-4xl font-bold sm:text-5xl">{headline}</h1>
-          <p className="mt-6 text-lg text-ink-muted">{body}</p>
+          <div className="inline-flex items-center rounded-full bg-[#E6F7F0] dark:bg-emerald-500/15 px-3.5 py-1 text-xs font-bold text-[#00A859] dark:text-emerald-400 mb-3">
+            {eyebrow}
+          </div>
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0B2545] dark:text-white">{headline}</h1>
+          <p className="mt-5 text-base sm:text-lg text-slate-500 dark:text-slate-400 leading-relaxed">{body}</p>
         </motion.div>
 
         <div className="mx-auto mt-12 grid max-w-3xl grid-cols-1 gap-4 sm:grid-cols-2">
           {bullets.map((bullet, index) => (
             <motion.div
               key={bullet}
-              initial={{ opacity: 0, y: 20, scale: 0.94 }}
-              whileInView={{ opacity: 1, y: 0, scale: 1 }}
-              whileHover={{ scale: 1.03, y: -2 }}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.4 }}
-              transition={{ duration: 0.45, delay: Math.min(index * 0.08, 0.32) }}
-              className="card flex items-center gap-3"
+              transition={{ duration: 0.4, delay: Math.min(index * 0.08, 0.32) }}
+              className="card flex items-center gap-3 border border-slate-200/90 bg-white dark:border-slate-800 dark:bg-slate-900 shadow-sm hover:border-slate-300 dark:hover:border-slate-700 p-4 rounded-xl"
             >
-              <Check className="h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
-              <span className="text-sm font-medium text-ink">{bullet}</span>
+              <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#E6F7F0] text-[#00A859] dark:bg-emerald-500/15 dark:text-emerald-400">
+                <Check className="h-4 w-4 shrink-0 font-bold" aria-hidden="true" />
+              </div>
+              <span className="text-sm font-bold text-[#0B2545] dark:text-white">{bullet}</span>
             </motion.div>
           ))}
         </div>
@@ -68,4 +69,3 @@ export default function PersonaHero({
     </section>
   );
 }
-
