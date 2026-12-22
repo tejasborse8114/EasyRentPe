@@ -23,16 +23,16 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <section className="section bg-white">
+    <section className="section bg-white dark:bg-slate-950 transition-colors duration-200">
       <div className="container-page">
         <div className="mx-auto max-w-2xl text-center">
-          <div className="inline-flex items-center rounded-full bg-[#E6F7F0] px-3.5 py-1 text-xs font-bold text-[#00A859] mb-3">
+          <div className="inline-flex items-center rounded-full bg-[#E6F7F0] dark:bg-emerald-500/15 px-3.5 py-1 text-xs font-bold text-[#00A859] dark:text-emerald-400 mb-3">
             Request a demo
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0B2545]">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0B2545] dark:text-white">
             See Easy RentPe in Action
           </h1>
-          <p className="mt-4 text-base sm:text-lg text-slate-500">
+          <p className="mt-4 text-base sm:text-lg text-slate-500 dark:text-slate-400">
             Tell us about your property and we&apos;ll set up a personalized walkthrough.
           </p>
         </div>

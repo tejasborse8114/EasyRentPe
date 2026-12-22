@@ -24,39 +24,39 @@ export type Feature = {
 export const HOME_FEATURES: Feature[] = [
   {
     icon: UserCheck,
-    title: "Tenant Onboarding & Verification",
+    title: "Digital Agreement & Selfie Verification",
     description:
-      "OTP-verified registration, Govt ID document uploads, digital declarations reviewed and approved by the owner.",
+      "OTP-verified registration, digital rental agreements with digital signature capture, selfie verification, and Govt ID uploads reviewed by the owner.",
   },
   {
     icon: Wallet,
-    title: "Rent & Payment Collection",
+    title: "Rent, PDF Receipts & Statements",
     description:
-      "Accept rent via UPI, cash, bank transfer, card, or cheque; owners set a default UPI ID so every property is ready to collect instantly.",
+      "Collect rent via UPI or cash, generate instant PDF payment receipts for owners & tenants, plus tenant statements and monthly owner dues-summary PDFs.",
   },
   {
     icon: BedDouble,
-    title: "Room & Occupancy Management",
+    title: "Rooms & Short-Term Guests",
     description:
-      "Configure single, double, triple, 4-bed, or dormitory rooms; track occupancy in real time; approve room-change requests from tenants.",
+      "Configure single, double, triple, 4-bed, or dormitory rooms; manage short-term tenant (guest) check-in/out with auto bed release and room-change requests.",
   },
   {
     icon: Receipt,
     title: "Dues, Penalties & Utility Billing",
     description:
-      "Auto-track rent, deposits, electricity/water readings, maintenance charges, and late-payment penalties per tenant.",
+      "Auto-track rent, deposits, electricity/water readings, maintenance charges, and late-payment penalties with downloadable dues-summary PDFs.",
+  },
+  {
+    icon: BarChart3,
+    title: "Excel & PDF Report Exports",
+    description:
+      "Export rent ledgers, tenant statements, dues summaries, and expense reports in one click in both Excel and PDF formats.",
   },
   {
     icon: Wrench,
-    title: "Complaints & Maintenance",
+    title: "Complaints & Multi-Language App",
     description:
-      "Residents raise complaints with photos, categorized by type (electricity, water, wifi, cleaning, etc.) and priority, tracked to resolution.",
-  },
-  {
-    icon: FileSignature,
-    title: "Agreements & Renewals",
-    description:
-      "Digital rental agreements with lock-in periods, signature capture, and automated renewal reminders.",
+      "Resolve tenant complaints with photos and run operations smoothly with Hindi & English app language support for owners and managers.",
   },
 ];
 
@@ -150,8 +150,9 @@ export const FEATURE_CATEGORIES: FeatureCategory[] = [
     heading: "Tenant & Onboarding",
     items: [
       "Email OTP-verified tenant registration",
-      "Digital declaration submission (ID proof, occupation, emergency contact)",
-      "Owner/admin review and approval workflow",
+      "Digital agreement & declaration with digital signature and selfie verification",
+      "Short-term tenant (guest) check-in & check-out with automatic bed release",
+      "Owner/manager review and approval workflow",
       "Student profile support (enrollment, course, semester, guardian details)",
     ],
   },
@@ -171,7 +172,7 @@ export const FEATURE_CATEGORIES: FeatureCategory[] = [
       "Multiple payment methods: UPI, cash",
       "Per-property UPI ID configuration",
       "OTP-verified cash payment confirmation",
-      "Online payments via integrated payment gateway",
+      "PDF payment receipts generated for both owner and tenant",
       "Owner-side payment verification before marking as received",
     ],
   },
@@ -179,6 +180,7 @@ export const FEATURE_CATEGORIES: FeatureCategory[] = [
     heading: "Dues, Penalties & Utilities",
     items: [
       "Configurable due types: rent, deposit, electricity/water, maintenance, late fee, damage, cleaning charge",
+      "Tenant statements, dues-summary PDFs & monthly owner dues summary",
       "Electricity meter reading history for accurate utility billing",
       "Penalty tracking (late payment, damage, rule violations) with amounts and status",
     ],
@@ -195,7 +197,7 @@ export const FEATURE_CATEGORIES: FeatureCategory[] = [
   {
     heading: "Agreements & Renewals",
     items: [
-      "Digital rental agreements with lock-in period tracking",
+      "Digital rental agreements with digital signature, selfie verification & lock-in period tracking",
       "Signature capture for renewals",
       "Automated renewal and expiry reminders",
     ],
@@ -205,6 +207,7 @@ export const FEATURE_CATEGORIES: FeatureCategory[] = [
     items: [
       "Manager role with granular, per-property permissions (dashboard, tenants, payments, complaints, etc.)",
       "Owners can assign specific properties to specific managers",
+      "Hindi & English app languages for owners and managers",
     ],
   },
   {
@@ -218,6 +221,8 @@ export const FEATURE_CATEGORIES: FeatureCategory[] = [
     heading: "Reporting & Analytics",
     items: [
       "Owner dashboard with occupancy, revenue, and complaint stats",
+      "Excel and PDF export for rent ledgers, dues summaries, and expense reports",
+      "Downloadable tenant statements and monthly owner dues-summary PDFs",
       "Manager dashboard scoped to assigned properties",
     ],
   },
@@ -245,8 +250,9 @@ export type PricingPlan = {
 export const PRICING_PLANS: PricingPlan[] = [
   {
     name: "Growth",
-    bestFor: "Multi-property owners",
+    bestFor: "New & multi-property owners",
     included: [
+      "Free trial period for new owners",
       "Core tenant, room, rent & complaint management",
       "Manager roles & permissions",
       "Multi-property dashboard",
@@ -288,7 +294,7 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     question: "How is Easy RentPe priced?",
     answer:
-      "A monthly fee calculated per bed.",
+      "New owners start with a free trial period, followed by a simple monthly fee calculated per bed (₹25/bed) with no setup fees.",
   },
   {
     question: "Do tenants need to install an app?",
@@ -303,7 +309,17 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     question: "Is my data secure?",
     answer:
-      "Tenant registration is OTP-verified, documents are securely uploaded, and access is role-based (owner, manager, tenant).",
+      "Tenant registration is OTP-verified, digital agreements include selfie verification and signature capture, documents are securely uploaded, and access is role-based (owner, manager, tenant).",
+  },
+  {
+    question: "Can I export reports and generate PDF receipts or statements?",
+    answer:
+      "Yes — Easy RentPe automatically generates PDF payment receipts for both owners and tenants, tenant statements, dues-summary PDFs, and monthly owner dues summaries, with full Excel and PDF export support.",
+  },
+  {
+    question: "Does the app support short-term guests and multiple languages?",
+    answer:
+      "Yes — you can manage short-term tenant (guest) check-ins and check-outs with automatic bed release, and owners and managers can switch between Hindi and English app languages anytime.",
   },
 ];
 

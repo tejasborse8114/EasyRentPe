@@ -14,26 +14,26 @@ import {
 
 export default function ConceptHero() {
   return (
-    <section className="relative overflow-hidden bg-white pt-8 pb-16 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24">
+    <section className="relative overflow-hidden bg-white dark:bg-slate-950 pt-8 pb-16 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24 transition-colors duration-200">
       <div className="container-page">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-8">
           
           {/* Left Column: Headlines & CTA */}
           <div className="lg:col-span-5 text-left space-y-6">
             {/* Pill Eyebrow */}
-            <div className="inline-flex items-center rounded-full bg-[#E6F7F0] px-3.5 py-1 text-xs font-bold text-[#00A859]">
+            <div className="inline-flex items-center rounded-full bg-[#E6F7F0] dark:bg-emerald-500/15 px-3.5 py-1 text-xs font-bold text-[#00A859] dark:text-emerald-400">
               Smart Hostel &amp; PG Management
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#0B2545] leading-[1.12]">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#0B2545] dark:text-white leading-[1.12]">
               Manage your PG.
               <br />
-              <span className="text-[#00A859]">Simplify your life.</span>
+              <span className="text-[#00A859] dark:text-emerald-400">Simplify your life.</span>
             </h1>
 
             {/* Subheadline */}
-            <p className="text-base sm:text-lg text-slate-500 leading-relaxed max-w-lg">
+            <p className="text-base sm:text-lg text-slate-500 dark:text-slate-400 leading-relaxed max-w-lg">
               Manage tenants, collect rent, track expenses and resolve complaints — all in one place.
             </p>
 
@@ -49,7 +49,7 @@ export default function ConceptHero() {
 
               <Link
                 href="/features"
-                className="btn-secondary rounded-xl px-6 py-3.5 text-base font-semibold border-slate-300 text-[#0B2545]"
+                className="btn-secondary rounded-xl px-6 py-3.5 text-base font-semibold border-slate-300 text-[#0B2545] dark:border-slate-700 dark:text-slate-100"
               >
                 Explore Features
               </Link>
